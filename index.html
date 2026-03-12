@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+<meta charset="UTF-8">
+<title>Portfolio - Man Frais</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Man Frais</h1>
+<p>Étudiant en informatique | Développeur Web</p>
+</header>
+
+<section class="presentation">
+
+<img src="c:\Users\manfr\Pictures\IMG-20251204-WA0035.jpg" class="photo">
+
+<h2>À propos de moi</h2>
+
+<p>
+Je suis étudiant en informatique passionné par le développement web
+et la création d'applications. l'aide me caracterise je suis la pour le changement
+</p>
+
+</section>
+
+<section class="competences">
+
+<h2>Mes compétences</h2>
+
+<div class="skills">
+
+<div class="skill">je maitrise HTMl</div>
+<div class="skill">CSS egalement</div>
+<div class="skill">je suis toujours pret</div>
+<div class="skill">Python java</div>
+
+</div>
+
+</section>
+
+<section class="contact">
+
+<button onclick="afficherFormulaire()">Me contacter</button>
+
+<div id="formulaire">
+
+<h2>Contact</h2>
+
+<input type="text" id="nom" placeholder="Nom"><br>
+
+<input type="email" id="email" placeholder="Email"><br>
+
+<input type="tel" id="numero" placeholder="Numéro"><br>
+
+<textarea id="message" placeholder="Message"></textarea><br>
+
+<button class="envoyer" onclick="envoyerMessage()">Envoyer</button>
+
+<p id="confirmation"></p>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
